@@ -106,7 +106,7 @@ With them, you can control the server with ease.
 - `docker-shutdown.sh` will shutdown the container
 
 #### Manually
-- download the docker-compose.yml
+- download the `docker-compose.yaml`
 - `docker compose up -d` or `docker-compose up -d`
 - to control the server use `docker attach hikup-server`
 - `docker compose down` or `docker-compose down`
@@ -128,7 +128,7 @@ cmake --build build --target hikup-server -j $(nproc)
 ```
 
 ## Static builds
-Use `*-static`flavours of scripts for this. Ensure that you have static library of OpenSSL.
+Use `build_src-static.sh` and `build_server-static.sh` instead of `build_src.sh` and `build_server.sh`. Ensure that you have a static library of OpenSSL.
 
 # Screenshots
 ## `hikup ls`
